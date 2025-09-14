@@ -1,0 +1,1 @@
+export const DEPARTMENTS = ["Production", "AD", "Camera", "Grip", "Electric", "Art", "Wardrobe", "MakeupHair", "Sound", "Locations", "Transportation", "Stunts", "SFX", "VFX", "Editorial", "PostSound", "Music", "Publicity", "Legal", "Accounting", "Misc"];
